@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Cek Masa Aktif Telkomsel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+  font-family:Arial;
+  background:#f5f7fa;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.card{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  width:320px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  border-radius:8px;
+  background:#e31e24;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{opacity:.9}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h2>📱 Cek Masa Aktif Telkomsel</h2>
+<p>Pilih salah satu cara:</p>
+
+<button onclick="location.href='tel:*888#'">📞 Dial *888#</button>
+<button onclick="window.open('https://my.telkomsel.com','_blank')">
+🌐 MyTelkomsel
+</button>
+
+<p style="margin-top:15px;font-size:13px;color:gray">
+Web ini hanya membantu cek resmi Telkomsel
+</p>
+</div>
+
+</body>
+</html>
